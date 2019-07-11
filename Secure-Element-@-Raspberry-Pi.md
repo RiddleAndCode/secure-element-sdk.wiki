@@ -8,7 +8,7 @@ Extended driver for the Cryptotronix EClet
 
 Status
 ---
-This software is in ***BETA***. I have tested the below commands, but some there are some features and documentation that I would like to finish. If you use this software, it will configure your ECC108 in a non-reversible way. It will allow you to sign and verify with P256 keys but future features may be incompatible.
+This software is in ***BETA***. We have tested the below commands, but some there are some features and documentation that I would like to finish. If you use this software, it will configure your ECC608 in a non-reversible way. It will allow you to sign and verify with P256 keys but future features may be incompatible.
 
 Releases
 -----
